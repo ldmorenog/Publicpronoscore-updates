@@ -1,481 +1,479 @@
 {
  "app": "quiniela-pro",
- "concurso": 897,
- "actualizado": "2026-11-28",
- "cierre": "2026-11-27T13:00:00-06:00",
- "cierre_texto": "viernes 27 de noviembre de 2026 · 13:00 hora del centro de México",
+ "concurso": 898,
+ "actualizado": "2026-12-03",
+ "cierre": "2026-12-05T21:00:00-06:00",
+ "cierre_texto": "sábado 5 de diciembre de 2026 · 21:00 hora del centro de México",
  "costo_base_mxn": 10,
  "juego": "Protouch",
  "temporada": "NFL 2026",
  "casilleros": [
   {
    "casillero": 1,
-   "local": "ACEREROS",
-   "visita": "BRONCOS",
-   "momio_local": 2.7,
-   "momio_visita": 1.4926,
-   "e": 0.4032258064516129,
-   "f": -0.5666666666666667,
-   "p": -0.2903225806451613,
-   "m": -0.2879835901349998,
-   "lv": 0.3983333333333333,
-   "total": -0.046181963972365056,
-   "pick": "D",
+   "local": "HALCONES",
+   "visita": "LEONES",
+   "momio_local": 3.1,
+   "momio_visita": 1.3891,
+   "e": -0.10752688172043011,
+   "f": -0.5333333333333333,
+   "p": -0.45161290322580644,
+   "m": -0.3811231649996658,
+   "lv": -0.5722222222222222,
+   "total": -0.35552330707219215,
+   "pick": "V",
    "colegial": false,
-   "fecha": "2026-11-27"
+   "fecha": "2026-12-06"
   },
   {
    "casillero": 2,
-   "local": "BENGALIES",
-   "visita": "SANTOS",
-   "momio_local": 1.1613,
-   "momio_visita": 5.56,
-   "e": 0.1881720430107527,
-   "f": 0.39999999999999997,
-   "p": 0.4838709677419355,
-   "m": 0.6544418490470594,
-   "lv": 0.19166666666666668,
-   "total": 0.34090514275832134,
-   "pick": "L",
+   "local": "OSOS",
+   "visita": "JAGUARES",
+   "momio_local": 1.5464,
+   "momio_visita": 2.54,
+   "e": 0.23118279569892472,
+   "f": 0.16666666666666674,
+   "p": -0.03225806451612903,
+   "m": 0.24314800313234142,
+   "lv": 0.013333333333333345,
+   "total": 0.14563600845395375,
+   "pick": "D",
    "colegial": false,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-06"
   },
   {
    "casillero": 3,
-   "local": "TEXANOS",
-   "visita": "CUERVOS",
-   "momio_local": 1.3106,
-   "momio_visita": 3.6,
-   "e": -0.10752688172043011,
-   "f": 0.6,
-   "p": 0.16129032258064516,
-   "m": 0.46621594102553654,
-   "lv": -0.02333333333333333,
-   "total": 0.19194868200412626,
-   "pick": "L",
+   "local": "BROWNS",
+   "visita": "BENGALIES",
+   "momio_local": 3.41,
+   "momio_visita": 1.3378,
+   "e": -0.016129032258064516,
+   "f": -0.39999999999999997,
+   "p": -0.25806451612903225,
+   "m": -0.4364547790555626,
+   "lv": -0.24555555555555555,
+   "total": -0.22409455018668523,
+   "pick": "V",
    "colegial": false,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-06"
   },
   {
    "casillero": 4,
-   "local": "POTROS",
-   "visita": "GIGANTES",
-   "momio_local": 3.69,
-   "momio_visita": 1.2985,
-   "e": -0.27419354838709675,
-   "f": -0.39999999999999997,
+   "local": "SANTOS",
+   "visita": "EMPACADORES",
+   "momio_local": 3.46,
+   "momio_visita": 1.33,
+   "e": -0.3118279569892473,
+   "f": -0.16666666666666666,
    "p": -0.41935483870967744,
-   "m": -0.4794026260398917,
-   "lv": -0.08666666666666666,
-   "total": -0.3340064513973537,
+   "m": -0.44467640918580376,
+   "lv": -0.2111111111111111,
+   "total": -0.29387392342170443,
    "pick": "V",
    "colegial": false,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-06"
   },
   {
    "casillero": 5,
-   "local": "DELFINES",
-   "visita": "JETS",
-   "momio_local": 2.69,
-   "momio_visita": 1.495,
-   "e": -0.08602150537634409,
-   "f": -0.26666666666666666,
-   "p": 0.03225806451612903,
-   "m": -0.2855436081242532,
-   "lv": -0.12222222222222223,
-   "total": -0.13508243727598568,
-   "pick": "D",
+   "local": "GIGANTES",
+   "visita": "49S",
+   "momio_local": 3.35,
+   "momio_visita": 1.3484,
+   "e": -0.17204301075268819,
+   "f": -0.19999999999999996,
+   "p": -0.5161290322580645,
+   "m": -0.426017367614507,
+   "lv": -0.013333333333333345,
+   "total": -0.2485136060960583,
+   "pick": "V",
    "colegial": false,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-06"
   },
   {
    "casillero": 6,
-   "local": "VIKINGOS",
-   "visita": "HALCONES",
-   "momio_local": 1.3175,
-   "momio_visita": 3.56,
-   "e": 0.03225806451612903,
-   "f": 0.09999999999999998,
-   "p": 0.3870967741935484,
-   "m": 0.459764223475141,
-   "lv": 0.1527777777777778,
-   "total": 0.1649468804711856,
+   "local": "BUCANEROS",
+   "visita": "CARGADORES",
+   "momio_local": 1.274,
+   "momio_visita": 3.92,
+   "e": 0.21505376344086022,
+   "f": -0.033333333333333354,
+   "p": 0.5161290322580645,
+   "m": 0.5094339622641509,
+   "lv": 0.15888888888888886,
+   "total": 0.22306052613782376,
    "pick": "L",
    "colegial": false,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-06"
   },
   {
    "casillero": 7,
-   "local": "CARGADORES",
-   "visita": "PATRIOTAS",
-   "momio_local": 1.8929,
-   "momio_visita": 1.9434,
-   "e": -0.26881720430107525,
-   "f": 0.0,
-   "p": -0.6451612903225806,
-   "m": 0.013163725464640405,
-   "lv": -0.06111111111111113,
-   "total": -0.21782960162574508,
+   "local": "TITANES",
+   "visita": "COMMANDERS",
+   "momio_local": 2.87,
+   "momio_visita": 1.4444,
+   "e": -0.3118279569892473,
+   "f": -0.8,
+   "p": -0.06451612903225806,
+   "m": -0.3304283330242908,
+   "lv": -0.275,
+   "total": -0.3971095177141217,
    "pick": "V",
    "colegial": false,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-06"
   },
   {
    "casillero": 8,
    "local": "CARDENALES",
-   "visita": "COMMANDERS",
-   "momio_local": 3.63,
-   "momio_visita": 1.3067,
-   "e": -0.005376344086021506,
-   "f": -0.6333333333333334,
-   "p": 0.03225806451612903,
-   "m": -0.4706180241861972,
-   "lv": -0.4722222222222222,
-   "total": -0.2567068766570445,
-   "pick": "V",
+   "visita": "AGUILAS",
+   "momio_local": 2.71,
+   "momio_visita": 1.4902,
+   "e": 0.26881720430107525,
+   "f": -0.6333333333333333,
+   "p": 0.1935483870967742,
+   "m": -0.29041474215513546,
+   "lv": -0.44,
+   "total": -0.10952442356815575,
+   "pick": "D",
    "colegial": false,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-06"
   },
   {
    "casillero": 9,
-   "local": "49S",
-   "visita": "HALC. MAR.",
-   "momio_local": 1.5882,
-   "momio_visita": 2.43,
-   "e": 0.08064516129032258,
-   "f": 0.16666666666666674,
-   "p": 0.12903225806451613,
-   "m": 0.20949678960728685,
-   "lv": 0.275,
-   "total": 0.1436127755807849,
-   "pick": "D",
+   "local": "BRONCOS",
+   "visita": "DELFINES",
+   "momio_local": 1.0633,
+   "momio_visita": 9.9,
+   "e": -0.22043010752688172,
+   "f": 0.5666666666666667,
+   "p": 0.7419354838709677,
+   "m": 0.8060255579980481,
+   "lv": 0.53,
+   "total": 0.3327358486069211,
+   "pick": "L",
    "colegial": false,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-06"
   },
   {
    "casillero": 10,
-   "local": "BROWNS",
-   "visita": "RAIDERS",
-   "momio_local": 1.4464,
-   "momio_visita": 2.87,
-   "e": 0.10752688172043011,
-   "f": 0.3666666666666667,
-   "p": 0.12903225806451613,
-   "m": 0.32981188027059594,
-   "lv": 0.31111111111111106,
-   "total": 0.2217296642064325,
-   "pick": "L",
+   "local": "VIKINGOS",
+   "visita": "PANTERAS",
+   "momio_local": 1.3717,
+   "momio_visita": 3.21,
+   "e": -0.010752688172043012,
+   "f": -0.2666666666666667,
+   "p": 0.22580645161290322,
+   "m": 0.40122661894056794,
+   "lv": 0.06111111111111113,
+   "total": 0.006995700364149292,
+   "pick": "D",
    "colegial": false,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-06"
   },
   {
    "casillero": 11,
-   "local": "BUCANEROS",
-   "visita": "PANTERAS",
-   "momio_local": 1.6452,
-   "momio_visita": 2.31,
-   "e": 0.11827956989247312,
-   "f": -0.26666666666666666,
-   "p": 0.03225806451612903,
-   "m": 0.16808252427184467,
-   "lv": -0.26,
-   "total": -0.034485476041340446,
-   "pick": "D",
+   "local": "PATRIOTAS",
+   "visita": "BILLS",
+   "momio_local": 5.28,
+   "momio_visita": 1.1745,
+   "e": 0.08602150537634409,
+   "f": -0.4666666666666667,
+   "p": -0.3548387096774194,
+   "m": -0.6360678596328143,
+   "lv": 0.03333333333333333,
+   "total": -0.21281599984007157,
+   "pick": "V",
    "colegial": false,
-   "fecha": "2026-11-30"
+   "fecha": "2026-12-06"
   },
   {
    "casillero": 12,
-   "local": "UCLA",
-   "visita": "USC",
-   "momio_local": 3.05,
-   "momio_visita": 1.4,
-   "e": 0.24318181818181822,
-   "f": 0.06666666666666665,
-   "p": 0.10218978102189781,
-   "m": -0.3707865168539326,
-   "lv": 0.6611111111111112,
-   "total": 0.15667993972365335,
-   "pick": "L",
-   "colegial": true,
-   "fecha": "2026-11-28",
-   "momio_implicito": false
+   "local": "ACEREROS",
+   "visita": "TEXANOS",
+   "momio_local": 2.16,
+   "momio_visita": 1.7353,
+   "e": 0.14516129032258066,
+   "f": -0.30000000000000004,
+   "p": 0.03225806451612903,
+   "m": -0.10902882961517728,
+   "lv": 0.14666666666666667,
+   "total": -0.018081411869667045,
+   "pick": "D",
+   "colegial": false,
+   "fecha": "2026-12-06"
   },
   {
    "casillero": 13,
-   "local": "TIGRES UANL",
-   "visita": "BORREGOS MTY",
-   "momio_local": 9.5,
-   "momio_visita": 6.3333,
-   "e": -0.25227272727272726,
-   "f": 0.1333333333333333,
-   "p": 0.0,
-   "m": 0.0,
-   "lv": 0.36761904761904757,
-   "total": -0.018056277056277055,
-   "pick": "D",
-   "colegial": true,
-   "fecha": "2026-11-27",
-   "momio_implicito": true
+   "local": "HALC. MAR.",
+   "visita": "VAQUEROS",
+   "momio_local": 1.3333,
+   "momio_visita": 3.44,
+   "e": 0.3870967741935484,
+   "f": 0.06666666666666665,
+   "p": 0.4838709677419355,
+   "m": 0.4413508474221189,
+   "lv": 0.07,
+   "total": 0.2911731891712165,
+   "pick": "L",
+   "colegial": false,
+   "fecha": "2026-12-07"
   }
  ],
  "stats": {
   "pxp": {
    "CARDENALES": {
-    "pf": 191,
-    "pa": 323,
-    "pf_local": 50,
-    "pa_local": 140,
+    "pf": 208,
+    "pa": 350,
+    "pf_local": 67,
+    "pa_local": 167,
     "pf_visita": 141,
     "pa_visita": 183
    },
    "HALCONES": {
-    "pf": 201,
-    "pa": 258,
+    "pf": 215,
+    "pa": 286,
     "pf_local": 108,
     "pa_local": 184,
-    "pf_visita": 93,
-    "pa_visita": 74
+    "pf_visita": 107,
+    "pa_visita": 102
    },
    "CUERVOS": {
-    "pf": 242,
-    "pa": 294,
+    "pf": 265,
+    "pa": 320,
     "pf_local": 84,
     "pa_local": 133,
-    "pf_visita": 158,
-    "pa_visita": 161
+    "pf_visita": 181,
+    "pa_visita": 187
    },
    "BILLS": {
-    "pf": 313,
-    "pa": 208,
-    "pf_local": 176,
-    "pa_local": 101,
+    "pf": 326,
+    "pa": 218,
+    "pf_local": 189,
+    "pa_local": 111,
     "pf_visita": 137,
     "pa_visita": 107
    },
    "PANTERAS": {
-    "pf": 254,
-    "pa": 269,
+    "pf": 292,
+    "pa": 289,
     "pf_local": 138,
     "pa_local": 187,
-    "pf_visita": 116,
-    "pa_visita": 82
+    "pf_visita": 154,
+    "pa_visita": 102
    },
    "OSOS": {
-    "pf": 262,
-    "pa": 197,
+    "pf": 301,
+    "pa": 232,
     "pf_local": 131,
     "pa_local": 89,
-    "pf_visita": 131,
-    "pa_visita": 108
+    "pf_visita": 170,
+    "pa_visita": 143
    },
    "BENGALIES": {
-    "pf": 298,
-    "pa": 215,
-    "pf_local": 131,
-    "pa_local": 103,
+    "pf": 317,
+    "pa": 224,
+    "pf_local": 150,
+    "pa_local": 112,
     "pf_visita": 167,
     "pa_visita": 112
    },
    "BROWNS": {
-    "pf": 188,
-    "pa": 220,
-    "pf_local": 88,
-    "pa_local": 76,
+    "pf": 201,
+    "pa": 236,
+    "pf_local": 101,
+    "pa_local": 92,
     "pf_visita": 100,
     "pa_visita": 144
    },
    "VAQUEROS": {
-    "pf": 337,
-    "pa": 312,
-    "pf_local": 205,
-    "pa_local": 187,
+    "pf": 375,
+    "pa": 351,
+    "pf_local": 243,
+    "pa_local": 226,
     "pf_visita": 132,
     "pa_visita": 125
    },
    "BRONCOS": {
-    "pf": 236,
-    "pa": 210,
+    "pf": 241,
+    "pa": 237,
     "pf_local": 133,
     "pa_local": 101,
-    "pf_visita": 103,
-    "pa_visita": 109
+    "pf_visita": 108,
+    "pa_visita": 136
    },
    "LEONES": {
-    "pf": 288,
-    "pa": 220,
-    "pf_local": 167,
-    "pa_local": 117,
+    "pf": 323,
+    "pa": 259,
+    "pf_local": 202,
+    "pa_local": 156,
     "pf_visita": 121,
     "pa_visita": 103
    },
    "EMPACADORES": {
-    "pf": 226,
-    "pa": 221,
+    "pf": 239,
+    "pa": 247,
     "pf_local": 105,
     "pa_local": 104,
-    "pf_visita": 121,
-    "pa_visita": 117
+    "pf_visita": 134,
+    "pa_visita": 143
    },
    "TEXANOS": {
-    "pf": 259,
-    "pa": 222,
-    "pf_local": 114,
-    "pa_local": 120,
+    "pf": 285,
+    "pa": 245,
+    "pf_local": 140,
+    "pa_local": 143,
     "pf_visita": 145,
     "pa_visita": 102
    },
    "POTROS": {
-    "pf": 211,
-    "pa": 297,
-    "pf_local": 109,
-    "pa_local": 133,
+    "pf": 241,
+    "pa": 331,
+    "pf_local": 139,
+    "pa_local": 167,
     "pf_visita": 102,
     "pa_visita": 164
    },
    "JAGUARES": {
-    "pf": 287,
-    "pa": 167,
-    "pf_local": 161,
-    "pa_local": 74,
+    "pf": 324,
+    "pa": 187,
+    "pf_local": 198,
+    "pa_local": 94,
     "pf_visita": 126,
     "pa_visita": 93
    },
    "JEFES": {
-    "pf": 271,
-    "pa": 163,
+    "pf": 281,
+    "pa": 176,
     "pf_local": 155,
     "pa_local": 65,
-    "pf_visita": 116,
-    "pa_visita": 98
+    "pf_visita": 126,
+    "pa_visita": 111
    },
    "CARGADORES": {
-    "pf": 168,
-    "pa": 266,
-    "pf_local": 91,
-    "pa_local": 146,
+    "pf": 178,
+    "pa": 301,
+    "pf_local": 101,
+    "pa_local": 181,
     "pf_visita": 77,
     "pa_visita": 120
    },
    "CARNEROS": {
-    "pf": 248,
-    "pa": 187,
-    "pf_local": 109,
-    "pa_local": 97,
+    "pf": 274,
+    "pa": 200,
+    "pf_local": 135,
+    "pa_local": 110,
     "pf_visita": 139,
     "pa_visita": 90
    },
    "DELFINES": {
-    "pf": 157,
-    "pa": 250,
-    "pf_local": 62,
-    "pa_local": 98,
+    "pf": 169,
+    "pa": 273,
+    "pf_local": 74,
+    "pa_local": 121,
     "pf_visita": 95,
     "pa_visita": 152
    },
    "VIKINGOS": {
-    "pf": 186,
-    "pa": 161,
-    "pf_local": 70,
-    "pa_local": 42,
+    "pf": 214,
+    "pa": 175,
+    "pf_local": 98,
+    "pa_local": 56,
     "pf_visita": 116,
     "pa_visita": 119
    },
    "PATRIOTAS": {
-    "pf": 221,
-    "pa": 242,
+    "pf": 256,
+    "pa": 252,
     "pf_local": 118,
     "pa_local": 84,
-    "pf_visita": 103,
-    "pa_visita": 158
+    "pf_visita": 138,
+    "pa_visita": 168
    },
    "SANTOS": {
-    "pf": 215,
-    "pa": 257,
+    "pf": 224,
+    "pa": 276,
     "pf_local": 114,
     "pa_local": 161,
-    "pf_visita": 101,
-    "pa_visita": 96
+    "pf_visita": 110,
+    "pa_visita": 115
    },
    "GIGANTES": {
-    "pf": 226,
-    "pa": 214,
+    "pf": 260,
+    "pa": 244,
     "pf_local": 126,
     "pa_local": 103,
-    "pf_visita": 100,
-    "pa_visita": 111
+    "pf_visita": 134,
+    "pa_visita": 141
    },
    "JETS": {
-    "pf": 221,
-    "pa": 278,
+    "pf": 244,
+    "pa": 290,
     "pf_local": 104,
     "pa_local": 129,
-    "pf_visita": 117,
-    "pa_visita": 149
+    "pf_visita": 140,
+    "pa_visita": 161
    },
    "RAIDERS": {
-    "pf": 275,
-    "pa": 327,
+    "pf": 291,
+    "pa": 340,
     "pf_local": 118,
     "pa_local": 132,
-    "pf_visita": 157,
-    "pa_visita": 195
+    "pf_visita": 173,
+    "pa_visita": 208
    },
    "AGUILAS": {
-    "pf": 167,
-    "pa": 237,
+    "pf": 206,
+    "pa": 275,
     "pf_local": 109,
     "pa_local": 144,
-    "pf_visita": 58,
-    "pa_visita": 93
+    "pf_visita": 97,
+    "pa_visita": 131
    },
    "ACEREROS": {
-    "pf": 214,
-    "pa": 201,
-    "pf_local": 111,
-    "pa_local": 68,
+    "pf": 241,
+    "pa": 206,
+    "pf_local": 138,
+    "pa_local": 73,
     "pf_visita": 103,
     "pa_visita": 133
    },
    "49S": {
-    "pf": 316,
-    "pa": 206,
-    "pf_local": 191,
-    "pa_local": 101,
+    "pf": 336,
+    "pa": 223,
+    "pf_local": 211,
+    "pa_local": 118,
     "pf_visita": 125,
     "pa_visita": 105
    },
    "HALC. MAR.": {
-    "pf": 223,
-    "pa": 175,
+    "pf": 240,
+    "pa": 195,
     "pf_local": 126,
     "pa_local": 105,
-    "pf_visita": 97,
-    "pa_visita": 70
+    "pf_visita": 114,
+    "pa_visita": 90
    },
    "BUCANEROS": {
-    "pf": 223,
-    "pa": 209,
-    "pf_local": 84,
-    "pa_local": 89,
+    "pf": 243,
+    "pa": 247,
+    "pf_local": 104,
+    "pa_local": 127,
     "pf_visita": 139,
     "pa_visita": 120
    },
    "TITANES": {
-    "pf": 197,
-    "pa": 290,
+    "pf": 217,
+    "pa": 327,
     "pf_local": 80,
     "pa_local": 140,
-    "pf_visita": 117,
-    "pa_visita": 150
+    "pf_visita": 137,
+    "pa_visita": 187
    },
    "COMMANDERS": {
-    "pf": 218,
-    "pa": 243,
+    "pf": 245,
+    "pa": 260,
     "pf_local": 159,
     "pa_local": 159,
-    "pf_visita": 59,
-    "pa_visita": 84
+    "pf_visita": 86,
+    "pa_visita": 101
    }
   },
   "pr": {
@@ -524,6 +522,7 @@
     1,
     0,
     0,
+    0,
     0
    ],
    "HALCONES": [
@@ -537,7 +536,8 @@
     0,
     0,
     0,
-    "B"
+    "B",
+    0
    ],
    "CUERVOS": [
     1,
@@ -545,6 +545,7 @@
     1,
     1,
     1,
+    0,
     0,
     0,
     0,
@@ -563,6 +564,7 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "PANTERAS": [
@@ -575,6 +577,7 @@
     0,
     0,
     0,
+    1,
     1,
     1
    ],
@@ -589,6 +592,7 @@
     1,
     1,
     "B",
+    1,
     1
    ],
    "BENGALIES": [
@@ -602,7 +606,8 @@
     1,
     1,
     1,
-    0
+    0,
+    1
    ],
    "BROWNS": [
     0,
@@ -615,7 +620,8 @@
     0,
     0,
     1,
-    "B"
+    "B",
+    0
    ],
    "VAQUEROS": [
     0,
@@ -628,7 +634,8 @@
     0,
     1,
     0,
-    1
+    1,
+    0
    ],
    "BRONCOS": [
     0,
@@ -641,7 +648,8 @@
     1,
     1,
     "B",
-    1
+    1,
+    0
    ],
    "LEONES": [
     1,
@@ -654,7 +662,8 @@
     1,
     1,
     1,
-    1
+    1,
+    0
    ],
    "EMPACADORES": [
     0,
@@ -667,7 +676,8 @@
     1,
     1,
     0,
-    "B"
+    "B",
+    0
    ],
    "TEXANOS": [
     0,
@@ -680,6 +690,7 @@
     "B",
     1,
     0,
+    1,
     1
    ],
    "POTROS": [
@@ -693,6 +704,7 @@
     0,
     0,
     1,
+    0,
     0
    ],
    "JAGUARES": [
@@ -706,7 +718,8 @@
     1,
     1,
     1,
-    0
+    0,
+    1
    ],
    "JEFES": [
     1,
@@ -719,7 +732,8 @@
     0,
     1,
     1,
-    1
+    1,
+    0
    ],
    "CARGADORES": [
     0,
@@ -732,6 +746,7 @@
     0,
     0,
     1,
+    0,
     0
    ],
    "CARNEROS": [
@@ -745,7 +760,8 @@
     1,
     1,
     1,
-    "B"
+    "B",
+    1
    ],
    "DELFINES": [
     0,
@@ -755,6 +771,7 @@
     0,
     "B",
     1,
+    0,
     0,
     0,
     0,
@@ -771,7 +788,8 @@
     0,
     0,
     1,
-    0
+    0,
+    1
    ],
    "PATRIOTAS": [
     0,
@@ -784,7 +802,8 @@
     1,
     0,
     0,
-    "B"
+    "B",
+    1
    ],
    "SANTOS": [
     0,
@@ -796,6 +815,7 @@
     0,
     "B",
     1,
+    0,
     0,
     0
    ],
@@ -810,6 +830,7 @@
     "B",
     1,
     0,
+    1,
     1
    ],
    "JETS": [
@@ -823,6 +844,7 @@
     0,
     0,
     0,
+    1,
     1
    ],
    "RAIDERS": [
@@ -836,7 +858,8 @@
     1,
     0,
     0,
-    0
+    0,
+    1
    ],
    "AGUILAS": [
     1,
@@ -849,6 +872,7 @@
     0,
     0,
     "B",
+    1,
     1
    ],
    "ACEREROS": [
@@ -862,7 +886,8 @@
     1,
     "B",
     0,
-    0
+    0,
+    1
    ],
    "49S": [
     1,
@@ -873,6 +898,7 @@
     1,
     0,
     "B",
+    1,
     1,
     1,
     1
@@ -888,7 +914,8 @@
     0,
     1,
     1,
-    "B"
+    "B",
+    0
    ],
    "BUCANEROS": [
     0,
@@ -901,6 +928,7 @@
     1,
     0,
     "B",
+    0,
     0
    ],
    "TITANES": [
@@ -913,6 +941,7 @@
     0,
     0,
     "B",
+    0,
     0,
     0
    ],
@@ -927,1112 +956,216 @@
     1,
     0,
     1,
+    1,
     1
    ]
   },
   "frec": {
    "1": {
-    "L": 2,
+    "L": 3,
     "D": 2,
     "V": 1,
-    "n": 5
+    "n": 6
    },
    "2": {
-    "L": 2,
+    "L": 3,
     "D": 2,
     "V": 1,
-    "n": 5
+    "n": 6
    },
    "3": {
     "L": 1,
-    "D": 3,
+    "D": 4,
     "V": 1,
-    "n": 5
+    "n": 6
    },
    "4": {
     "L": 2,
-    "D": 1,
+    "D": 2,
     "V": 2,
-    "n": 5
+    "n": 6
    },
    "5": {
     "L": 1,
     "D": 4,
-    "V": 0,
-    "n": 5
+    "V": 1,
+    "n": 6
    },
    "6": {
-    "L": 0,
+    "L": 1,
     "D": 4,
     "V": 1,
-    "n": 5
+    "n": 6
    },
    "7": {
     "L": 1,
     "D": 2,
-    "V": 2,
-    "n": 5
+    "V": 3,
+    "n": 6
    },
    "8": {
     "L": 2,
     "D": 1,
-    "V": 2,
-    "n": 5
+    "V": 3,
+    "n": 6
    },
    "9": {
     "L": 3,
-    "D": 0,
+    "D": 1,
     "V": 2,
-    "n": 5
+    "n": 6
    },
    "10": {
     "L": 0,
-    "D": 3,
+    "D": 4,
     "V": 2,
-    "n": 5
+    "n": 6
    },
    "11": {
     "L": 2,
     "D": 2,
-    "V": 1,
-    "n": 5
+    "V": 2,
+    "n": 6
    },
    "12": {
     "L": 3,
     "D": 2,
-    "V": 0,
-    "n": 5
+    "V": 1,
+    "n": 6
    },
    "13": {
     "L": 0,
     "D": 1,
-    "V": 4,
-    "n": 5
+    "V": 5,
+    "n": 6
    }
   },
   "oficial": [
-   "D",
-   "L",
    "L",
    "L",
    "D",
    "D",
-   "D",
+   "V",
    "L",
-   "L",
+   "V",
+   "V",
    "D",
-   "L",
    "D",
+   "V",
+   "V",
    "V"
   ]
  },
- "lesiones": {
-  "49S": [
-   [
-    "Brock Purdy",
-    "QB",
-    "Ankle",
-    "Out"
-   ],
-   [
-    "Jordan Watkins",
-    "WR",
-    "Groin",
-    "Out"
-   ],
-   [
-    "Dre Greenlaw",
-    "LB",
-    "Neck",
-    "Questionable"
-   ],
-   [
-    "Mike Evans",
-    "WR",
-    "Achilles",
-    "Questionable"
-   ],
-   [
-    "Siran Neal",
-    "S",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "Upton Stout",
-    "CB",
-    "Shoulder",
-    "Questionable"
-   ],
-   [
-    "Austen Pleasants",
-    "OT",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "Christian Kirk",
-    "WR",
-    "Knee",
-    "IR"
-   ],
-   [
-    "Ricky Pearsall",
-    "WR",
-    "Knee",
-    "IR"
-   ]
-  ],
-  "ACEREROS": [
-   [
-    "Alex Highsmith",
-    "LB",
-    "Ankle",
-    "Out"
-   ],
-   [
-    "Cole Holcomb",
-    "LB",
-    "Heel",
-    "Out"
-   ],
-   [
-    "Brandin Echols",
-    "CB",
-    "Quadriceps",
-    "Questionable"
-   ],
-   [
-    "Jack Sawyer",
-    "OLB",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "Ben Skowronek",
-    "WR",
-    "Calf",
-    "IR"
-   ],
-   [
-    "Gennings Dunker",
-    "G",
-    "Knee",
-    "IR"
-   ]
-  ],
-  "BENGALIES": [
-   [
-    "Dalton Risner",
-    "G",
-    "Knee",
-    "Out"
-   ],
-   [
-    "Tee Higgins",
-    "WR",
-    "Hamstring",
-    "Questionable"
-   ],
-   [
-    "Andrei Iosivas",
-    "WR",
-    "Thumb",
-    "IR"
-   ],
-   [
-    "Jalen Davis",
-    "CB",
-    "Hamstring",
-    "IR"
-   ],
-   [
-    "Oren Burks",
-    "LB",
-    "Groin",
-    "IR"
-   ],
-   [
-    "Erick All Jr.",
-    "TE",
-    "Knee (ACL)",
-    "IR"
-   ]
-  ],
-  "BRONCOS": [
-   [
-    "Taylor Rapp",
-    "S",
-    "Quadriceps",
-    "Out"
-   ],
-   [
-    "Caleb Lohner",
-    "TE",
-    "Foot",
-    "IR"
-   ],
-   [
-    "Jonah Elliss",
-    "OLB",
-    "Ankle",
-    "IR"
-   ],
-   [
-    "Sai'vion Jones",
-    "DE",
-    "Hamstring",
-    "IR"
-   ]
-  ],
-  "BROWNS": [
-   [
-    "Derek Barnett",
-    "DE",
-    "Hamstring",
-    "Out"
-   ],
-   [
-    "Austin Barber",
-    "OT",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "Denzel Boston",
-    "WR",
-    "Quadriceps",
-    "Questionable"
-   ],
-   [
-    "Raheim Sanders",
-    "RB",
-    "Hip",
-    "IR"
-   ]
-  ],
-  "BUCANEROS": [
-   [
-    "Antoine Winfield Jr.",
-    "S",
-    "Ankle",
-    "Questionable"
-   ],
-   [
-    "Benjamin Morrison",
-    "CB",
-    "Hamstring",
-    "Questionable"
-   ],
-   [
-    "Elijah Simmons",
-    "DT",
-    "Concussion",
-    "Questionable"
-   ],
-   [
-    "SirVocea Dennis",
-    "LB",
-    "Back",
-    "Questionable"
-   ],
-   [
-    "Tez Johnson",
-    "WR",
-    "Illness",
-    "Questionable"
-   ],
-   [
-    "Christian Rozeboom",
-    "LB",
-    "Finger",
-    "IR"
-   ],
-   [
-    "Jalen McMillan",
-    "WR",
-    "Knee",
-    "IR"
-   ]
-  ],
-  "CARDENALES": [
-   [
-    "Carson Beck",
-    "QB",
-    "Back",
-    "Out"
-   ],
-   [
-    "Jon Gaines II",
-    "G",
-    "Ankle",
-    "Out"
-   ],
-   [
-    "Hunter Long",
-    "TE",
-    "Ankle",
-    "Questionable"
-   ],
-   [
-    "Karson Sharar",
-    "LB",
-    "Groin",
-    "Questionable"
-   ],
-   [
-    "Cody Simon",
-    "LB",
-    "Calf",
-    "Questionable"
-   ],
-   [
-    "Jeremiyah Love",
-    "RB",
-    "Ankle",
-    "IR"
-   ],
-   [
-    "Zachary Carter",
-    "DT",
-    "Knee",
-    "IR"
-   ]
-  ],
-  "CARGADORES": [
-   [
-    "Daiyan Henley",
-    "LB",
-    "Knee",
-    "Out"
-   ],
-   [
-    "Justin Herbert",
-    "QB",
-    "Concussion",
-    "Out"
-   ],
-   [
-    "Keaton Mitchell",
-    "RB",
-    "Knee",
-    "Out"
-   ],
-   [
-    "Akheem Mesidor",
-    "LB",
-    "Ankle",
-    "Doubtful"
-   ],
-   [
-    "Brenen Thompson",
-    "WR",
-    "Hamstring",
-    "Doubtful"
-   ],
-   [
-    "Dalvin Tomlinson",
-    "DT",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "David Njoku",
-    "TE",
-    "Shoulder",
-    "Questionable"
-   ],
-   [
-    "Kendall Williamson",
-    "S",
-    "Calf",
-    "Questionable"
-   ],
-   [
-    "Tarheeb Still",
-    "CB",
-    "Ankle",
-    "Questionable"
-   ],
-   [
-    "Tuli Tuipulotu",
-    "LB",
-    "Ankle",
-    "Questionable"
-   ],
-   [
-    "Deane Leonard",
-    "CB",
-    "Groin",
-    "IR"
-   ],
-   [
-    "Derwin James Jr.",
-    "S",
-    "Hamstring",
-    "IR"
-   ],
-   [
-    "Rodney Shelley",
-    "CB",
-    "Ankle",
-    "IR"
-   ]
-  ],
-  "COMMANDERS": [
-   [
-    "Amik Robertson",
-    "CB",
-    "Ankle",
-    "Out"
-   ],
-   [
-    "Laremy Tunsil",
-    "OT",
-    "Triceps",
-    "IR"
-   ],
-   [
-    "Terry McLaurin",
-    "WR",
-    "Knee",
-    "IR"
-   ],
-   [
-    "Daron Payne",
-    "DT",
-    "Foot",
-    "IR"
-   ],
-   [
-    "Dyami Brown",
-    "WR",
-    "Calf",
-    "IR"
-   ]
-  ],
-  "CUERVOS": [
-   [
-    "Jaylinn Hawkins",
-    "S",
-    "Knee",
-    "Out"
-   ],
-   [
-    "Nnamdi Madubuike",
-    "DT",
-    "Hamstring",
-    "Out"
-   ],
-   [
-    "Olaivavega Ioane",
-    "G",
-    "Hand",
-    "Out"
-   ],
-   [
-    "Lamar Jackson",
-    "QB",
-    "Thumb",
-    "IR"
-   ],
-   [
-    "Tyler Huntley",
-    "QB",
-    "Toe",
-    "IR"
-   ]
-  ],
-  "DELFINES": [
-   [
-    "Bradley Pinion",
-    "P",
-    "Groin",
-    "Out"
-   ],
-   [
-    "Jared Wayne",
-    "WR",
-    "Quadriceps",
-    "Out"
-   ],
-   [
-    "JuJu Brents",
-    "CB",
-    "Neck",
-    "Out"
-   ],
-   [
-    "Malik Willis",
-    "QB",
-    "Groin",
-    "IR"
-   ],
-   [
-    "Ronnie Harrison Jr.",
-    "LB",
-    "Hamstring",
-    "IR"
-   ]
-  ],
-  "GIGANTES": [
-   [
-    "Shelby Harris",
-    "DT",
-    "Illness",
-    "Out"
-   ],
-   [
-    "Greg Newsome II",
-    "CB",
-    "Ankle",
-    "IR"
-   ],
-   [
-    "Jaxson Dart",
-    "QB",
-    "Knee",
-    "IR"
-   ],
-   [
-    "Brian Burns",
-    "LB",
-    "Knee (ACL)",
-    "IR"
-   ],
-   [
-    "Tremaine Edmunds",
-    "LB",
-    "Chest",
-    "IR"
-   ],
-   [
-    "Tyrone Tracy Jr.",
-    "RB",
-    "Hamstring",
-    "IR"
-   ]
-  ],
-  "HALC. MAR.": [
-   [
-    "Abraham Lucas",
-    "OT",
-    "Ankle",
-    "Out"
-   ],
-   [
-    "Jarran Reed",
-    "DT",
-    "Toe",
-    "Out"
-   ],
-   [
-    "Quenton Nelson",
-    "G",
-    "Knee",
-    "Out"
-   ],
-   [
-    "George Holani",
-    "RB",
-    "Knee",
-    "IR"
-   ]
-  ],
-  "HALCONES": [
-   [
-    "Billy Bowman Jr.",
-    "CB",
-    "Hamstring",
-    "Out"
-   ],
-   [
-    "DeMarcco Hellams",
-    "S",
-    "Foot",
-    "Out"
-   ],
-   [
-    "Jahan Dotson",
-    "WR",
-    "Hamstring",
-    "Out"
-   ],
-   [
-    "Matthew Bergeron",
-    "G",
-    "Back",
-    "Out"
-   ],
-   [
-    "Zachariah Branch",
-    "WR",
-    "Hamstring",
-    "Out"
-   ]
-  ],
-  "JETS": [
-   [
-    "Omar Cooper Jr.",
-    "WR",
-    "Ankle",
-    "Out"
-   ],
-   [
-    "Harrison Phillips",
-    "DT",
-    "Ankle",
-    "Questionable"
-   ],
-   [
-    "David Onyemata",
-    "DT",
-    "Abdomen",
-    "IR"
-   ],
-   [
-    "T'Vondre Sweat",
-    "DT",
-    "Knee",
-    "IR"
-   ]
-  ],
-  "PANTERAS": [
-   [
-    "Bobby Okereke",
-    "LB",
-    "Foot",
-    "Questionable"
-   ],
-   [
-    "Darren Waller",
-    "TE",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "Feleipe Franks",
-    "TE",
-    "Wrist",
-    "Questionable"
-   ],
-   [
-    "Jackson Kuwatch",
-    "LB",
-    "Illness",
-    "Questionable"
-   ],
-   [
-    "Jaelan Phillips",
-    "LB",
-    "Ankle",
-    "Questionable"
-   ],
-   [
-    "Mitchell Evans",
-    "TE",
-    "Achilles",
-    "Questionable"
-   ],
-   [
-    "Patrick Jones II",
-    "LB",
-    "Ankle",
-    "Questionable"
-   ],
-   [
-    "Tetairoa McMillan",
-    "WR",
-    "Foot",
-    "Questionable"
-   ],
-   [
-    "Tommy Tremble",
-    "TE",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "Jaycee Horn",
-    "CB",
-    "Quadriceps",
-    "IR"
-   ],
-   [
-    "Jonathon Brooks",
-    "RB",
-    "Groin",
-    "IR"
-   ],
-   [
-    "Brady Christensen",
-    "G",
-    "Hamstring",
-    "IR"
-   ],
-   [
-    "Taylor Moton",
-    "OT",
-    "Fibula",
-    "IR"
-   ]
-  ],
-  "PATRIOTAS": [
-   [
-    "A.J. Brown",
-    "WR",
-    "Hamstring",
-    "Out"
-   ],
-   [
-    "Carlton Davis III",
-    "CB",
-    "Knee",
-    "Out"
-   ],
-   [
-    "Drake Maye",
-    "QB",
-    "Fibula",
-    "Out"
-   ],
-   [
-    "Christian Barmore",
-    "DT",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "Reggie Gilliam",
-    "FB",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "Walter Rouse",
-    "OT",
-    "Concussion",
-    "Questionable"
-   ],
-   [
-    "Alijah Vera-Tucker",
-    "G",
-    "Hamstring",
-    "IR"
-   ],
-   [
-    "Romeo Doubs",
-    "WR",
-    "Shoulder",
-    "IR"
-   ]
-  ],
-  "POTROS": [
-   [
-    "Charvarius Ward",
-    "CB",
-    "Knee",
-    "Out"
-   ],
-   [
-    "Jalen Travis",
-    "OT",
-    "Knee",
-    "Out"
-   ],
-   [
-    "Jerry Tillery",
-    "DT",
-    "Calf",
-    "Out"
-   ],
-   [
-    "Seth McGowan",
-    "RB",
-    "Hamstring",
-    "Out"
-   ],
-   [
-    "Will Mallory",
-    "TE",
-    "Hamstring",
-    "Out"
-   ],
-   [
-    "Drew Ogletree",
-    "TE",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "Alec Pierce",
-    "WR",
-    "Heel",
-    "IR"
-   ],
-   [
-    "Caden Curry",
-    "LB",
-    "Wrist",
-    "IR"
-   ],
-   [
-    "Cam Taylor-Britt",
-    "CB",
-    "Groin",
-    "IR"
-   ]
-  ],
-  "RAIDERS": [
-   [
-    "Adam Butler",
-    "DT",
-    "Concussion",
-    "Out"
-   ],
-   [
-    "Jackson Powers-Johnson",
-    "G",
-    "Achilles",
-    "Out"
-   ],
-   [
-    "Tim Keenan III",
-    "DT",
-    "Knee",
-    "Out"
-   ],
-   [
-    "Tonka Hemingway",
-    "DT",
-    "Stinger",
-    "Out"
-   ],
-   [
-    "Brock Bowers",
-    "TE",
-    "Ankle",
-    "Questionable"
-   ],
-   [
-    "Darrell Luter Jr.",
-    "CB",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "JJ Pegues",
-    "DT",
-    "Elbow",
-    "Questionable"
-   ],
-   [
-    "Patrick Johnson",
-    "DE",
-    "Stinger",
-    "IR"
-   ]
-  ],
-  "SANTOS": [
-   [
-    "Juwan Johnson",
-    "TE",
-    "Hamstring",
-    "Out"
-   ],
-   [
-    "Asim Richards",
-    "OT",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "Noah Fant",
-    "TE",
-    "Calf",
-    "Questionable"
-   ],
-   [
-    "Taliese Fuaga",
-    "OT",
-    "Knee",
-    "Questionable"
-   ]
-  ],
-  "TEXANOS": [
-   [
-    "Brevin Jordan",
-    "TE",
-    "Foot",
-    "Out"
-   ],
-   [
-    "Danielle Hunter",
-    "DE",
-    "Hamstring",
-    "Out"
-   ],
-   [
-    "Kayshon Boutte",
-    "WR",
-    "Hip",
-    "Out"
-   ],
-   [
-    "Keylan Rutledge",
-    "G",
-    "Neck",
-    "Out"
-   ],
-   [
-    "Jake Hummel",
-    "LB",
-    "Abdomen",
-    "Questionable"
-   ]
-  ],
-  "VIKINGOS": [
-   [
-    "Christian Darrisaw",
-    "OT",
-    "Shoulder",
-    "Out"
-   ],
-   [
-    "Isaiah Rodgers",
-    "CB",
-    "Quadriceps",
-    "Out"
-   ],
-   [
-    "Jordan Addison",
-    "WR",
-    "Thumb",
-    "Out"
-   ],
-   [
-    "Harrison Smith",
-    "S",
-    "Thigh",
-    "Questionable"
-   ],
-   [
-    "Donovan Jackson",
-    "G",
-    "Knee",
-    "IR"
-   ]
-  ]
- },
+ "lesiones": {},
  "clima": {
   "1": {
-   "d": "No (abierto)",
-   "t": 37.8,
-   "l": 37
+   "d": "Techo retráctil",
+   "t": null,
+   "l": null
   },
   "2": {
    "d": "No (abierto)",
-   "t": 50.8,
-   "l": 80
+   "t": null,
+   "l": null
   },
   "3": {
-   "d": "Techo retráctil",
-   "t": 69.5,
-   "l": 1
+   "d": "No (abierto)",
+   "t": null,
+   "l": null
   },
   "4": {
-   "d": "Techo retráctil",
-   "t": 46.2,
-   "l": 99
-  },
-  "5": {
-   "d": "No (abierto)",
-   "t": 76.8,
-   "l": 1
-  },
-  "6": {
    "d": "Domo (techo fijo)",
    "t": null,
    "l": null
   },
+  "5": {
+   "d": "No (abierto)",
+   "t": null,
+   "l": null
+  },
+  "6": {
+   "d": "No (abierto)",
+   "t": null,
+   "l": null
+  },
   "7": {
-   "d": "Domo (techo fijo)",
+   "d": "No (abierto)",
    "t": null,
    "l": null
   },
   "8": {
    "d": "Techo retráctil",
-   "t": 74.7,
-   "l": 0
+   "t": null,
+   "l": null
   },
   "9": {
    "d": "No (abierto)",
-   "t": 65.9,
-   "l": 61
+   "t": null,
+   "l": null
   },
   "10": {
-   "d": "No (abierto)",
-   "t": 48.7,
-   "l": 100
+   "d": "Domo (techo fijo)",
+   "t": null,
+   "l": null
   },
   "11": {
    "d": "No (abierto)",
-   "t": 67.9,
-   "l": 31
+   "t": null,
+   "l": null
   },
   "12": {
    "d": "No (abierto)",
-   "t": 73.2,
-   "l": 0
+   "t": null,
+   "l": null
   },
   "13": {
    "d": "No (abierto)",
-   "t": 61.3,
-   "l": 2
+   "t": null,
+   "l": null
   }
  },
  "estadios": {
   "1": {
-   "nombre": "Acrisure Stadium",
-   "ciudad": "Pittsburgh, PA",
+   "nombre": "Mercedes-Benz Stadium",
+   "ciudad": "Atlanta, GA",
    "pais": "EE. UU.",
-   "tipo": "Abierto"
+   "tipo": "Techo retráctil"
   },
   "2": {
-   "nombre": "Paycor Stadium",
-   "ciudad": "Cincinnati, OH",
+   "nombre": "Soldier Field",
+   "ciudad": "Chicago, IL",
    "pais": "EE. UU.",
    "tipo": "Abierto"
   },
   "3": {
-   "nombre": "NRG Stadium",
-   "ciudad": "Houston, TX",
+   "nombre": "Huntington Bank Field",
+   "ciudad": "Cleveland, OH",
    "pais": "EE. UU.",
-   "tipo": "Techo retráctil"
+   "tipo": "Abierto"
   },
   "4": {
-   "nombre": "Lucas Oil Stadium",
-   "ciudad": "Indianapolis, IN",
+   "nombre": "Caesars Superdome",
+   "ciudad": "Nueva Orleans, LA",
    "pais": "EE. UU.",
-   "tipo": "Techo retráctil"
+   "tipo": "Domo (techo fijo)"
   },
   "5": {
-   "nombre": "Hard Rock Stadium",
-   "ciudad": "Miami Gardens, FL",
+   "nombre": "MetLife Stadium",
+   "ciudad": "East Rutherford, NJ",
    "pais": "EE. UU.",
    "tipo": "Abierto"
   },
   "6": {
-   "nombre": "U.S. Bank Stadium",
-   "ciudad": "Minneapolis, MN",
+   "nombre": "Raymond James Stadium",
+   "ciudad": "Tampa, FL",
    "pais": "EE. UU.",
-   "tipo": "Domo (techo fijo)"
+   "tipo": "Abierto"
   },
   "7": {
-   "nombre": "SoFi Stadium",
-   "ciudad": "Inglewood, CA",
+   "nombre": "Nissan Stadium",
+   "ciudad": "Nashville, TN",
    "pais": "EE. UU.",
-   "tipo": "Domo (techo fijo)"
+   "tipo": "Abierto"
   },
   "8": {
    "nombre": "State Farm Stadium",
@@ -2041,37 +1174,69 @@
    "tipo": "Techo retráctil"
   },
   "9": {
-   "nombre": "Levi's Stadium",
-   "ciudad": "Santa Clara, CA",
+   "nombre": "Empower Field at Mile High",
+   "ciudad": "Denver, CO",
    "pais": "EE. UU.",
    "tipo": "Abierto"
   },
   "10": {
-   "nombre": "Huntington Bank Field",
-   "ciudad": "Cleveland, OH",
+   "nombre": "U.S. Bank Stadium",
+   "ciudad": "Minneapolis, MN",
    "pais": "EE. UU.",
-   "tipo": "Abierto"
+   "tipo": "Domo (techo fijo)"
   },
   "11": {
-   "nombre": "Raymond James Stadium",
-   "ciudad": "Tampa, FL",
+   "nombre": "Gillette Stadium",
+   "ciudad": "Foxborough, MA",
    "pais": "EE. UU.",
    "tipo": "Abierto"
   },
   "12": {
-   "nombre": "Rose Bowl",
-   "ciudad": "Pasadena, CA",
+   "nombre": "Acrisure Stadium",
+   "ciudad": "Pittsburgh, PA",
    "pais": "EE. UU.",
    "tipo": "Abierto"
   },
   "13": {
-   "nombre": "Estadio Gaspar Mass",
-   "ciudad": "San Nicolás de los Garza",
-   "pais": "NL",
+   "nombre": "Lumen Field",
+   "ciudad": "Seattle, WA",
+   "pais": "EE. UU.",
    "tipo": "Abierto"
   }
  },
  "pasados": {
+  "897": {
+   "picks": [
+    "D",
+    "L",
+    "L",
+    "V",
+    "D",
+    "L",
+    "V",
+    "V",
+    "D",
+    "L",
+    "D",
+    "L",
+    "D"
+   ],
+   "oficial": [
+    "L",
+    "L",
+    "D",
+    "D",
+    "V",
+    "L",
+    "V",
+    "V",
+    "D",
+    "D",
+    "V",
+    "V",
+    "V"
+   ]
+  },
   "896": {
    "picks": [
     "D",
@@ -2138,9 +1303,9 @@
   }
  },
  "hist_fila": [
-  896,
-  "2026-11-24",
-  "DLLLDDDLLDLDV"
+  897,
+  "2026-12-01",
+  "LLDDVLVVDDVVV"
  ],
  "historial_modelo": [
   {
@@ -2435,6 +1600,65 @@
     {
      "local": "California",
      "visita": "Stanford"
+    }
+   ]
+  },
+  {
+   "concurso": 897,
+   "picks": "DLLVDLVVDLDLD",
+   "oficial": "LLDDVLVVDDVVV",
+   "equipos": [
+    {
+     "local": "ACEREROS",
+     "visita": "BRONCOS"
+    },
+    {
+     "local": "BENGALIES",
+     "visita": "SANTOS"
+    },
+    {
+     "local": "TEXANOS",
+     "visita": "CUERVOS"
+    },
+    {
+     "local": "POTROS",
+     "visita": "GIGANTES"
+    },
+    {
+     "local": "DELFINES",
+     "visita": "JETS"
+    },
+    {
+     "local": "VIKINGOS",
+     "visita": "HALCONES"
+    },
+    {
+     "local": "CARGADORES",
+     "visita": "PATRIOTAS"
+    },
+    {
+     "local": "CARDENALES",
+     "visita": "COMMANDERS"
+    },
+    {
+     "local": "49S",
+     "visita": "HALC. MAR."
+    },
+    {
+     "local": "BROWNS",
+     "visita": "RAIDERS"
+    },
+    {
+     "local": "BUCANEROS",
+     "visita": "PANTERAS"
+    },
+    {
+     "local": "UCLA",
+     "visita": "USC"
+    },
+    {
+     "local": "TIGRES UANL",
+     "visita": "BORREGOS MTY"
     }
    ]
   }
@@ -3420,7 +2644,7 @@
  },
  "protouch_inicial": {
   "local": "ACEREROS",
-  "visita": "BRONCOS"
+  "visita": "TEXANOS"
  },
- "primer_partido": "2026-11-27T14:00:00-06:00"
+ "primer_partido": "2026-12-06T12:00:00-06:00"
 }
