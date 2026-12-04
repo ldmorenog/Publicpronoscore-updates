@@ -1,7 +1,7 @@
 {
  "app": "quiniela-pro",
  "concurso": 898,
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "cierre": "2026-12-05T21:00:00-06:00",
  "cierre_texto": "sábado 5 de diciembre de 2026 · 21:00 hora del centro de México",
  "costo_base_mxn": 10,
@@ -1060,18 +1060,18 @@
  "clima": {
   "1": {
    "d": "Techo retráctil",
-   "t": null,
-   "l": null
+   "t": 70,
+   "l": 40
   },
   "2": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 47,
+   "l": 100
   },
   "3": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 51,
+   "l": 100
   },
   "4": {
    "d": "Domo (techo fijo)",
@@ -1080,28 +1080,28 @@
   },
   "5": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 49,
+   "l": 10
   },
   "6": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 81,
+   "l": 6
   },
   "7": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 68,
+   "l": 100
   },
   "8": {
    "d": "Techo retráctil",
-   "t": null,
-   "l": null
+   "t": 60,
+   "l": 1
   },
   "9": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 30,
+   "l": 19
   },
   "10": {
    "d": "Domo (techo fijo)",
@@ -1110,18 +1110,18 @@
   },
   "11": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 46,
+   "l": 10
   },
   "12": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 54,
+   "l": 100
   },
   "13": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 49,
+   "l": 8
   }
  },
  "estadios": {
