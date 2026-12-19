@@ -2433,7 +2433,7 @@
    "l": 0
   },
   "10": {
-   "d": "Techo fijo (laterales abiertos)",
+   "d": "Domo (techo fijo, laterales abiertos)",
    "t": 74,
    "l": 0
   },
@@ -2512,7 +2512,7 @@
    "nombre": "SoFi Stadium",
    "ciudad": "Inglewood, CA",
    "pais": "EE. UU.",
-   "tipo": "Abierto"
+   "tipo": "Domo (techo fijo, laterales abiertos)"
   },
   "11": {
    "nombre": "Allegiant Stadium",
