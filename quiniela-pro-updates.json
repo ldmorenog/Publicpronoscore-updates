@@ -1,8 +1,8 @@
 {
  "app": "quiniela-pro",
  "concurso": 901,
- "actualizado": "2026-12-24",
- "cierre": "2026-12-25T17:00-06:00",
+ "actualizado": "2026-12-25",
+ "cierre": "2026-12-25T17:00:00-06:00",
  "cierre_texto": "viernes 25 de diciembre de 2026 · 17:00 hora del centro de México",
  "costo_base_mxn": 10,
  "juego": "Protouch",
@@ -1182,7 +1182,7 @@
     "Deebo Samuel Sr.",
     "WR",
     "Shoulder",
-    "Questionable"
+    "Out"
    ],
    [
     "Deommodore Lenoir",
@@ -1194,18 +1194,6 @@
     "Dominick Puni",
     "OL",
     "Knee",
-    "Questionable"
-   ],
-   [
-    "Dre Greenlaw",
-    "LB",
-    "Neck",
-    "Questionable"
-   ],
-   [
-    "Fred Warner",
-    "LB",
-    "Ankle",
     "Questionable"
    ],
    [
@@ -1224,7 +1212,7 @@
     "Mike Evans",
     "WR",
     "Achilles",
-    "Questionable"
+    "Out"
    ],
    [
     "Ricky Pearsall",
@@ -1253,12 +1241,6 @@
     "IR"
    ],
    [
-    "Chris Boswell",
-    "K",
-    "Back",
-    "Questionable"
-   ],
-   [
     "DeShon Elliott",
     "DB",
     "Knee",
@@ -1275,12 +1257,6 @@
     "CB",
     "Knee",
     "IR"
-   ],
-   [
-    "Jack Sawyer",
-    "DL",
-    "Knee",
-    "Questionable"
    ],
    [
     "Mason McCormick",
@@ -1315,12 +1291,6 @@
   ],
   "BENGALIES": [
    [
-    "Boye Mafe",
-    "DL",
-    "Heel",
-    "Questionable"
-   ],
-   [
     "Cedric Johnson",
     "DE",
     "Shoulder",
@@ -1345,27 +1315,15 @@
     "IR"
    ],
    [
-    "Joe Burrow",
-    "QB",
-    "Ribs",
-    "Questionable"
-   ],
-   [
     "Kyle Dugger",
-    "DB",
+    "S",
     "Ankle",
-    "Questionable"
+    "Out"
    ],
    [
     "Oren Burks",
     "LB",
     "Groin",
-    "IR"
-   ],
-   [
-    "Samaje Perine",
-    "RB",
-    "Hip",
     "Questionable"
    ],
    [
@@ -1389,34 +1347,10 @@
     "IR"
    ],
    [
-    "Elgton Jenkins",
-    "G",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "Emmanuel McNeil-Warren",
-    "DB",
-    "Hip",
-    "Questionable"
-   ],
-   [
-    "Jared Verse",
-    "DL",
-    "Knee",
-    "Questionable"
-   ],
-   [
     "Jeremiah Owusu-Koramoah",
     "LB",
     "Neck",
     "IR"
-   ],
-   [
-    "KC Concepcion Jr.",
-    "WR",
-    "Knee",
-    "Questionable"
    ],
    [
     "Kalia Davis",
@@ -1425,34 +1359,10 @@
     "IR"
    ],
    [
-    "Malachi Corley",
-    "WR",
-    "Quadricep",
-    "Questionable"
-   ],
-   [
-    "Maliek Collins",
-    "DT",
-    "Neck",
-    "Questionable"
-   ],
-   [
-    "Mason Graham",
-    "DL",
-    "Shin",
-    "Questionable"
-   ],
-   [
     "Mike Hall Jr.",
     "DT",
     "Concussion",
-    "Questionable"
-   ],
-   [
-    "Myles Harden",
-    "DB",
-    "Hamstring",
-    "Questionable"
+    "Out"
    ],
    [
     "Nathaniel Watson",
@@ -1467,12 +1377,6 @@
     "Questionable"
    ],
    [
-    "Sam Williams",
-    "DL",
-    "Knee",
-    "Questionable"
-   ],
-   [
     "Teven Jenkins",
     "OL",
     "Back",
@@ -1482,7 +1386,7 @@
     "Tyson Campbell",
     "CB",
     "Knee",
-    "Questionable"
+    "Out"
    ],
    [
     "Tytus Howard",
@@ -1492,6 +1396,12 @@
    ]
   ],
   "BUCANEROS": [
+   [
+    "Alex Anzalone",
+    "LB",
+    "Ankle",
+    "Questionable"
+   ],
    [
     "Antoine Winfield Jr.",
     "DB",
@@ -1540,19 +1450,19 @@
     "Jeremiyah Love",
     "RB",
     "Ankle",
-    "IR"
+    "Questionable"
    ],
    [
     "Karson Sharar",
     "LB",
     "Concussion",
-    "Questionable"
+    "Out"
    ],
    [
     "Kedon Slovis",
     "QB",
     "Chest",
-    "Questionable"
+    "Out"
    ],
    [
     "Kendrick Bourne",
@@ -1596,12 +1506,6 @@
     "Daiyan Henley",
     "LB",
     "Knee",
-    "Questionable"
-   ],
-   [
-    "David Njoku",
-    "TE",
-    "Foot",
     "Questionable"
    ],
    [
@@ -1670,7 +1574,7 @@
     "Omar Speights",
     "LB",
     "Knee",
-    "Doubtful"
+    "Out"
    ],
    [
     "Poona Ford",
@@ -1699,40 +1603,16 @@
   ],
   "COMMANDERS": [
    [
-    "Amik Robertson",
-    "CB",
-    "Ankle",
-    "Questionable"
-   ],
-   [
-    "Antonio Williams",
-    "WR",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "Brandon Aiyuk",
-    "WR",
-    "Lower Body",
-    "Questionable"
-   ],
-   [
     "Charles Omenihu",
     "DE",
     "Calf",
-    "Questionable"
+    "Out"
    ],
    [
     "Daron Payne",
     "DT",
     "Foot",
     "IR"
-   ],
-   [
-    "Deatrich Wise Jr.",
-    "DE",
-    "Foot",
-    "Questionable"
    ],
    [
     "Dyami Brown",
@@ -1759,18 +1639,6 @@
     "IR"
    ],
    [
-    "Jordan Magee",
-    "LB",
-    "Ankle",
-    "Questionable"
-   ],
-   [
-    "K'Lavon Chaisson",
-    "LB",
-    "Knee",
-    "Questionable"
-   ],
-   [
     "Laremy Tunsil",
     "OT",
     "Triceps",
@@ -1790,21 +1658,9 @@
    ],
    [
     "Quan Martin",
-    "DB",
+    "S",
     "Groin",
-    "Doubtful"
-   ],
-   [
-    "Sam Cosmi",
-    "OL",
-    "Ankle",
-    "Questionable"
-   ],
-   [
-    "Stefon Diggs",
-    "WR",
-    "Knee",
-    "Questionable"
+    "Out"
    ],
    [
     "Terry McLaurin",
@@ -1816,7 +1672,7 @@
     "Treylon Burks",
     "WR",
     "Quadricep",
-    "Doubtful"
+    "Out"
    ]
   ],
   "CUERVOS": [
@@ -1833,22 +1689,10 @@
     "IR"
    ],
    [
-    "Ethan Burke",
-    "DE",
-    "Wrist",
-    "Questionable"
-   ],
-   [
     "Ethan Pocic",
     "OL",
     "Knee",
     "IR"
-   ],
-   [
-    "Josh Cuevas",
-    "TE",
-    "Concussion",
-    "Questionable"
    ],
    [
     "Keondre Jackson",
@@ -1884,19 +1728,13 @@
     "Mike Green",
     "DL",
     "Foot",
-    "Questionable"
+    "Out"
    ],
    [
     "Nate Wiggins",
     "CB",
     "Concussion",
-    "Questionable"
-   ],
-   [
-    "Roger Rosengarten",
-    "OL",
-    "Concussion",
-    "Questionable"
+    "Doubtful"
    ],
    [
     "Tavius Robinson",
@@ -2011,6 +1849,12 @@
     "IR"
    ],
    [
+    "Chris Manhertz",
+    "TE",
+    "Knee",
+    "Questionable"
+   ],
+   [
     "Darnell Mooney",
     "WR",
     "Knee",
@@ -2020,12 +1864,6 @@
     "Deonte Banks",
     "DB",
     "Concussion",
-    "Questionable"
-   ],
-   [
-    "Francis Mauigoa",
-    "OT",
-    "Shoulder",
     "Questionable"
    ],
    [
@@ -2043,7 +1881,13 @@
    [
     "Jon Runyan Jr.",
     "G",
-    "Lower Leg",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "Kayvon Thibodeaux",
+    "DL",
+    "Jaw",
     "Questionable"
    ],
    [
@@ -2091,12 +1935,6 @@
     "Questionable"
    ],
    [
-    "Jacardia Wright",
-    "RB",
-    "Foot",
-    "Out"
-   ],
-   [
     "Jadarian Price",
     "RB",
     "Knee - ACL",
@@ -2104,21 +1942,21 @@
    ],
    [
     "Josh Jobe",
-    "DB",
+    "CB",
     "Knee",
-    "Questionable"
+    "Out"
    ],
    [
-    "Quenton Nelson",
-    "OL",
-    "Knee",
-    "Questionable"
+    "Julian Neal",
+    "CB",
+    "Hamstring",
+    "Out"
    ],
    [
     "Zach Charbonnet",
     "RB",
     "Concussion",
-    "Questionable"
+    "Out"
    ]
   ],
   "HALCONES": [
@@ -2126,12 +1964,18 @@
     "Bijan Robinson",
     "RB",
     "Knee",
+    "Out"
+   ],
+   [
+    "C.J. Henderson",
+    "CB",
+    "Ankle",
     "Questionable"
    ],
    [
-    "Chris Lindstrom",
-    "G",
-    "Knee",
+    "Cameron Thomas",
+    "DL",
+    "Groin",
     "Questionable"
    ],
    [
@@ -2162,13 +2006,7 @@
     "Drake London",
     "WR",
     "Concussion",
-    "Questionable"
-   ],
-   [
-    "Gervon Dexter Sr.",
-    "DL",
-    "Knee",
-    "Questionable"
+    "Out"
    ],
    [
     "Kendal Daniels",
@@ -2177,22 +2015,10 @@
     "Questionable"
    ],
    [
-    "Kyle Pitts Sr.",
-    "TE",
-    "Foot",
-    "Questionable"
-   ],
-   [
     "Michael Penix Jr.",
     "QB",
     "Shoulder",
     "IR"
-   ],
-   [
-    "Olamide Zaccheaus",
-    "WR",
-    "Illness",
-    "Questionable"
    ]
   ],
   "JAGUARES": [
@@ -2212,12 +2038,6 @@
     "Bhayshul Tuten",
     "RB",
     "Ankle",
-    "Questionable"
-   ],
-   [
-    "Chris Rodriguez Jr.",
-    "RB",
-    "Neck",
     "Questionable"
    ],
    [
@@ -2266,12 +2086,6 @@
     "Travis Hunter",
     "DB",
     "Thumb",
-    "Questionable"
-   ],
-   [
-    "Trevor Lawrence",
-    "QB",
-    "Concussion",
     "Questionable"
    ],
    [
@@ -2363,12 +2177,6 @@
     "Questionable"
    ],
    [
-    "Harrison Phillips",
-    "DT",
-    "Ankle",
-    "Questionable"
-   ],
-   [
     "Jeremy Ruckert",
     "TE",
     "Elbow",
@@ -2413,9 +2221,9 @@
     "Questionable"
    ],
    [
-    "Ennis Rakestraw Jr.",
-    "DB",
-    "Shoulder",
+    "Devin Cochran",
+    "OL",
+    "Knee",
     "Questionable"
    ],
    [
@@ -2499,6 +2307,12 @@
     "IR"
    ],
    [
+    "Jalen Coker",
+    "WR",
+    "Quadricep",
+    "Questionable"
+   ],
+   [
     "Jaycee Horn",
     "CB",
     "Quadriceps",
@@ -2535,12 +2349,6 @@
     "T",
     "Knee",
     "IR"
-   ],
-   [
-    "DeMario Douglas",
-    "WR",
-    "Ankle",
-    "Questionable"
    ],
    [
     "Drake Maye",
@@ -2587,22 +2395,22 @@
   ],
   "POTROS": [
    [
+    "Akeem Davis-Gaither",
+    "LB",
+    "Knee",
+    "Questionable"
+   ],
+   [
     "Alec Pierce",
     "WR",
     "Heel",
     "IR"
    ],
    [
-    "Anthony Gould",
-    "WR",
-    "Knee",
-    "Questionable"
-   ],
-   [
     "Justin Walley",
     "CB",
     "Concussion",
-    "Questionable"
+    "Out"
    ],
    [
     "Mo Alie-Cox",
@@ -2625,9 +2433,9 @@
   ],
   "RAIDERS": [
    [
-    "Brock Bowers",
-    "TE",
-    "Ankle",
+    "Adam Butler",
+    "DT",
+    "Illness",
     "Questionable"
    ],
    [
@@ -2681,21 +2489,9 @@
     "IR"
    ],
    [
-    "Jonas Sanker",
+    "Christian Braswell",
     "DB",
-    "Hamstring",
-    "Questionable"
-   ],
-   [
-    "Jordyn Tyson",
-    "WR",
-    "Knee",
-    "Questionable"
-   ],
-   [
-    "Kaden Elliss",
-    "LB",
-    "Knee",
+    "Achilles",
     "Questionable"
    ],
    [
@@ -2722,7 +2518,7 @@
     "Carnell Tate",
     "WR",
     "Ankle",
-    "Questionable"
+    "Out"
    ],
    [
     "Chimere Dike",
@@ -2734,7 +2530,7 @@
     "John Franklin-Myers",
     "DT",
     "Concussion",
-    "Questionable"
+    "Out"
    ],
    [
     "Truman Jones",
@@ -2801,22 +2597,10 @@
   ],
   "VIKINGOS": [
    [
-    "Aaron Jones Sr.",
-    "RB",
-    "Knee",
-    "Questionable"
-   ],
-   [
     "Andrew Van Ginkel",
     "LB",
     "Shoulder",
     "IR"
-   ],
-   [
-    "Chaz Chambliss",
-    "DE",
-    "Illness",
-    "Questionable"
    ],
    [
     "Donovan Jackson",
@@ -2840,13 +2624,13 @@
     "Josh Oliver",
     "TE",
     "Biceps",
-    "IR"
+    "Out"
    ],
    [
     "Kyle Van Noy",
     "LB",
     "Hamstring",
-    "Doubtful"
+    "Out"
    ]
   ]
  },
