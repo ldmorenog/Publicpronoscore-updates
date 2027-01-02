@@ -1,7 +1,7 @@
 {
  "app": "quiniela-pro",
  "concurso": 902,
- "actualizado": "2026-12-30",
+ "actualizado": "2027-01-02",
  "cierre": "2027-01-02T19:00:00-06:00",
  "cierre_texto": "sábado 2 de enero de 2027 · 19:00 hora del centro de México",
  "costo_base_mxn": 10,
@@ -12,14 +12,14 @@
    "casillero": 1,
    "local": "CARGADORES",
    "visita": "JEFES",
-   "momio_local": 4.22,
-   "momio_visita": 1.2451,
+   "momio_local": 3.99,
+   "momio_visita": 1.266,
    "e": -0.3279569892473118,
    "f": 0.06666666666666665,
    "p": -0.8064516129032258,
-   "m": -0.5443450257085872,
+   "m": -0.5182648401826484,
    "lv": -0.4785714285714286,
-   "total": -0.3420740016225286,
+   "total": -0.3397267849251941,
    "pick": "V",
    "colegial": false,
    "fecha": "2027-01-02"
@@ -28,14 +28,14 @@
    "casillero": 2,
    "local": "HALCONES",
    "visita": "SANTOS",
-   "momio_local": 2.36,
-   "momio_visita": 1.6211,
+   "momio_local": 2.11,
+   "momio_visita": 1.7634,
    "e": 0.23655913978494625,
    "f": -0.3333333333333333,
    "p": 0.12903225806451613,
-   "m": -0.18560196930496595,
+   "m": -0.08948210874167392,
    "lv": -0.3732142857142857,
-   "total": -0.035638509034681964,
+   "total": -0.02698772158398568,
    "pick": "D",
    "colegial": false,
    "fecha": "2027-01-03"
@@ -44,14 +44,14 @@
    "casillero": 3,
    "local": "PANTERAS",
    "visita": "HALC. MAR.",
-   "momio_local": 2.54,
-   "momio_visita": 1.5435,
+   "momio_local": 2.66,
+   "momio_visita": 1.5051,
    "e": -0.17204301075268819,
    "f": -0.06666666666666665,
    "p": -0.3548387096774194,
-   "m": -0.24403085588343332,
+   "m": -0.27728025737677364,
    "lv": -0.2111111111111111,
-   "total": -0.18688033975352333,
+   "total": -0.18987278588792397,
    "pick": "V",
    "colegial": false,
    "fecha": "2027-01-03"
@@ -60,14 +60,14 @@
    "casillero": 4,
    "local": "BROWNS",
    "visita": "POTROS",
-   "momio_local": 1.4237,
-   "momio_visita": 2.96,
+   "momio_local": 1.3436,
+   "momio_visita": 3.38,
    "e": 0.08602150537634409,
    "f": 0.06666666666666665,
    "p": 0.3870967741935484,
-   "m": 0.35045737618906403,
+   "m": 0.43111186383267003,
    "lv": 0.36130952380952386,
-   "total": 0.1863172775282907,
+   "total": 0.19357618141621524,
    "pick": "L",
    "colegial": false,
    "fecha": "2027-01-03"
@@ -76,14 +76,14 @@
    "casillero": 5,
    "local": "VAQUEROS",
    "visita": "GIGANTES",
-   "momio_local": 1.6211,
-   "momio_visita": 2.36,
+   "momio_local": 1.6329,
+   "momio_visita": 2.33,
    "e": -0.2956989247311828,
    "f": -0.2333333333333333,
    "p": -0.0967741935483871,
-   "m": 0.18560196930496595,
+   "m": 0.17590653309445103,
    "lv": 0.22083333333333333,
-   "total": -0.1480834571711552,
+   "total": -0.14895604643010155,
    "pick": "D",
    "colegial": false,
    "fecha": "2027-01-03"
@@ -92,14 +92,14 @@
    "casillero": 6,
    "local": "JETS",
    "visita": "VIKINGOS",
-   "momio_local": 2.69,
-   "momio_visita": 1.495,
+   "momio_local": 2.64,
+   "momio_visita": 1.5102,
    "e": -0.021505376344086023,
    "f": 0.33333333333333326,
    "p": -0.6129032258064516,
-   "m": -0.2855436081242532,
+   "m": -0.27222784444123177,
    "lv": 0.041666666666666664,
-   "total": -0.049596774193548396,
+   "total": -0.048398355462076464,
    "pick": "D",
    "colegial": false,
    "fecha": "2027-01-03"
@@ -108,14 +108,14 @@
    "casillero": 7,
    "local": "TITANES",
    "visita": "ACEREROS",
-   "momio_local": 2.15,
-   "momio_visita": 1.7353,
+   "momio_local": 2.25,
+   "momio_visita": 1.6803,
    "e": -0.46236559139784944,
    "f": 0.2,
    "p": -0.41935483870967744,
-   "m": -0.10673564460916785,
+   "m": -0.144950767117014,
    "lv": 0.004761904761904745,
-   "total": -0.19706550140960238,
+   "total": -0.20050486243530852,
    "pick": "V",
    "colegial": false,
    "fecha": "2027-01-03"
@@ -124,14 +124,14 @@
    "casillero": 8,
    "local": "CARDENALES",
    "visita": "RAIDERS",
-   "momio_local": 3.18,
-   "momio_visita": 1.3774,
+   "momio_local": 2.96,
+   "momio_visita": 1.4237,
    "e": 0.12365591397849462,
    "f": -0.23333333333333334,
    "p": -0.03225806451612903,
-   "m": -0.3955325404836091,
+   "m": -0.35045737618906403,
    "lv": -0.40476190476190477,
-   "total": -0.10036444170036046,
+   "total": -0.09630767691385139,
    "pick": "D",
    "colegial": false,
    "fecha": "2027-01-03"
@@ -140,14 +140,14 @@
    "casillero": 9,
    "local": "OSOS",
    "visita": "LEONES",
-   "momio_local": 1.4367,
-   "momio_visita": 2.9,
+   "momio_local": 1.4132,
+   "momio_visita": 3.0,
    "e": 0.21505376344086022,
    "f": -0.20000000000000007,
    "p": 0.12903225806451613,
-   "m": 0.33742246408559495,
+   "m": 0.35955769056466963,
    "lv": 0.09722222222222224,
-   "total": 0.08673540528024834,
+   "total": 0.08872757566336506,
    "pick": "D",
    "colegial": false,
    "fecha": "2027-01-03"
@@ -156,14 +156,14 @@
    "casillero": 10,
    "local": "49S",
    "visita": "AGUILAS",
-   "momio_local": 1.0581,
-   "momio_visita": 10.5,
+   "momio_local": 1.0667,
+   "momio_visita": 9.7,
    "e": 0.6129032258064516,
    "f": 0.6,
    "p": 0.9032258064516129,
-   "m": 0.8169076232252707,
+   "m": 0.801852006650134,
    "lv": 0.6444444444444444,
-   "total": 0.6831919369863316,
+   "total": 0.6818369314945694,
    "pick": "L",
    "colegial": false,
    "fecha": "2027-01-03"
@@ -173,13 +173,13 @@
    "local": "PATRIOTAS",
    "visita": "BRONCOS",
    "momio_local": 2.25,
-   "momio_visita": 1.6803,
+   "momio_visita": 1.6757,
    "e": 0.510752688172043,
    "f": -0.1333333333333333,
    "p": -0.22580645161290322,
-   "m": -0.144950767117014,
+   "m": -0.14629238097664113,
    "lv": 0.29861111111111105,
-   "total": 0.12404134852219274,
+   "total": 0.12392060327482629,
    "pick": "D",
    "colegial": false,
    "fecha": "2027-01-03"
@@ -188,14 +188,14 @@
    "casillero": 12,
    "local": "BUCANEROS",
    "visita": "CARNEROS",
-   "momio_local": 2.63,
-   "momio_visita": 1.5128,
+   "momio_local": 2.59,
+   "momio_visita": 1.5263,
    "e": -0.15591397849462366,
    "f": 0.3333333333333333,
    "p": -0.22580645161290322,
-   "m": -0.2696726851404847,
+   "m": -0.25841168039258555,
    "lv": -0.24107142857142858,
-   "total": -0.05515187806817358,
+   "total": -0.05413838764086265,
    "pick": "D",
    "colegial": false,
    "fecha": "2027-01-03"
@@ -204,14 +204,14 @@
    "casillero": 13,
    "local": "EMPACADORES",
    "visita": "TEXANOS",
-   "momio_local": 1.5747,
+   "momio_local": 1.5714,
    "momio_visita": 2.47,
    "e": 0.11290322580645161,
    "f": 0.0,
    "p": 0.06451612903225806,
-   "m": 0.2213513981259426,
+   "m": 0.2223486910476568,
    "lv": -0.08035714285714285,
-   "total": 0.06414397606174957,
+   "total": 0.06423373242470386,
    "pick": "D",
    "colegial": false,
    "fecha": "2027-01-04"
@@ -1184,72 +1184,1529 @@
    "L"
   ]
  },
- "lesiones": {},
+ "lesiones": {
+  "49S": [
+   [
+    "C.J. West",
+    "DT",
+    "Knee - MCL",
+    "IR"
+   ],
+   [
+    "Christian Kirk",
+    "WR",
+    "Knee",
+    "IR"
+   ],
+   [
+    "Christian McCaffrey",
+    "RB",
+    "kidney",
+    "Out"
+   ],
+   [
+    "Colton McKivitz",
+    "OL",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "De'Zhaun Stribling",
+    "WR",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "Deebo Samuel Sr.",
+    "WR",
+    "Shoulder",
+    "Out"
+   ],
+   [
+    "Dominick Puni",
+    "G",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Dre Greenlaw",
+    "LB",
+    "Neck",
+    "Questionable"
+   ],
+   [
+    "Gracen Halton",
+    "DT",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Isaac Guerendo",
+    "RB",
+    "Pectoral",
+    "Questionable"
+   ],
+   [
+    "Ji'Ayir Brown",
+    "S",
+    "Groin",
+    "Questionable"
+   ],
+   [
+    "Malik Mustapha",
+    "DB",
+    "Forearm",
+    "IR"
+   ],
+   [
+    "Mike Evans",
+    "WR",
+    "Achilles",
+    "Out"
+   ],
+   [
+    "Mykel Williams",
+    "DE",
+    "Concussion",
+    "Out"
+   ],
+   [
+    "Ricky Pearsall",
+    "WR",
+    "Knee",
+    "IR"
+   ],
+   [
+    "Upton Stout",
+    "CB",
+    "Shoulder",
+    "Questionable"
+   ]
+  ],
+  "ACEREROS": [
+   [
+    "Ben Skowronek",
+    "WR",
+    "Calf",
+    "IR"
+   ],
+   [
+    "DeShon Elliott",
+    "DB",
+    "Knee",
+    "IR"
+   ],
+   [
+    "Derrick Harmon",
+    "DL",
+    "Foot",
+    "IR"
+   ],
+   [
+    "Donte Kent",
+    "CB",
+    "Knee",
+    "IR"
+   ],
+   [
+    "Jamel Dean",
+    "CB",
+    "Quadricep",
+    "Questionable"
+   ],
+   [
+    "Mason McCormick",
+    "G",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "Mason Rudolph",
+    "QB",
+    "Hamstring",
+    "Out"
+   ],
+   [
+    "Sean Murphy-Bunting",
+    "CB",
+    "Quadriceps",
+    "IR"
+   ]
+  ],
+  "AGUILAS": [
+   [
+    "Darius Cooper",
+    "WR",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "DeVonta Smith",
+    "WR",
+    "Calf",
+    "Out"
+   ],
+   [
+    "Jalen Carter",
+    "DT",
+    "Hand",
+    "Doubtful"
+   ],
+   [
+    "Jalen Hurts",
+    "QB",
+    "Calf",
+    "IR"
+   ],
+   [
+    "Jonathan Jones",
+    "CB",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "Jordan Mailata",
+    "T",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Kenny Moore II",
+    "CB",
+    "Foot",
+    "Out"
+   ],
+   [
+    "Quinyon Mitchell",
+    "CB",
+    "Shoulder",
+    "Out"
+   ],
+   [
+    "Saquon Barkley",
+    "RB",
+    "Neck",
+    "IR"
+   ],
+   [
+    "Will Shipley",
+    "RB",
+    "Abdomen",
+    "Out"
+   ]
+  ],
+  "BRONCOS": [
+   [
+    "Alex Singleton",
+    "LB",
+    "Ankle",
+    "Out"
+   ],
+   [
+    "Caleb Lohner",
+    "TE",
+    "Foot",
+    "IR"
+   ],
+   [
+    "Frank Crum",
+    "T",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Jonah Elliss",
+    "OLB",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Jonathon Cooper",
+    "LB",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "Nick Gargiulo",
+    "G",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Sai'vion Jones",
+    "DE",
+    "Hamstring",
+    "Questionable"
+   ]
+  ],
+  "BROWNS": [
+   [
+    "Blake Whiteheart",
+    "TE",
+    "Illness",
+    "Questionable"
+   ],
+   [
+    "Carson Schwesinger",
+    "LB",
+    "Lower Leg",
+    "IR"
+   ],
+   [
+    "Deshaun Watson",
+    "QB",
+    "Knee - ACL",
+    "IR"
+   ],
+   [
+    "Grant Delpit",
+    "S",
+    "Rib",
+    "Questionable"
+   ],
+   [
+    "Jeremiah Owusu-Koramoah",
+    "LB",
+    "Neck",
+    "IR"
+   ],
+   [
+    "Kalia Davis",
+    "DL",
+    "Quadriceps",
+    "IR"
+   ],
+   [
+    "Teven Jenkins",
+    "OL",
+    "Back",
+    "IR"
+   ],
+   [
+    "Tyson Campbell",
+    "CB",
+    "Knee",
+    "Out"
+   ]
+  ],
+  "BUCANEROS": [
+   [
+    "A'Shawn Robinson",
+    "DT",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "Antoine Winfield Jr.",
+    "DB",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Benjamin Morrison",
+    "DB",
+    "Hamstring",
+    "IR"
+   ],
+   [
+    "Bucky Irving",
+    "RB",
+    "Ankle",
+    "Out"
+   ],
+   [
+    "Cody Mauch",
+    "G",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "Elijah Simmons",
+    "DT",
+    "Toe",
+    "Questionable"
+   ],
+   [
+    "Graham Barton",
+    "C",
+    "Concussion",
+    "Out"
+   ],
+   [
+    "Jacob Parrish",
+    "CB",
+    "Concussion",
+    "Out"
+   ],
+   [
+    "Kenny Gainwell",
+    "RB",
+    "Shoulder",
+    "IR"
+   ]
+  ],
+  "CARDENALES": [
+   [
+    "Andrew Wingard",
+    "S",
+    "Back",
+    "Questionable"
+   ],
+   [
+    "Denzel Burke",
+    "CB",
+    "Concussion",
+    "Out"
+   ],
+   [
+    "Gardner Minshew II",
+    "QB",
+    "Elbow",
+    "IR"
+   ],
+   [
+    "James Conner",
+    "RB",
+    "Foot",
+    "IR"
+   ],
+   [
+    "Jedrick Wills",
+    "T",
+    "Foot",
+    "Out"
+   ],
+   [
+    "Josh Sweat",
+    "LB",
+    "Foot",
+    "Questionable"
+   ],
+   [
+    "Kedon Slovis",
+    "QB",
+    "Chest",
+    "Out"
+   ],
+   [
+    "Kendrick Bourne",
+    "WR",
+    "Lower Leg",
+    "IR"
+   ],
+   [
+    "Michael Wilson",
+    "WR",
+    "Neck",
+    "IR"
+   ],
+   [
+    "Paris Johnson Jr.",
+    "OL",
+    "Biceps",
+    "IR"
+   ],
+   [
+    "Teagan Quitoriano",
+    "TE",
+    "Hamstring",
+    "IR"
+   ],
+   [
+    "Tip Reiman",
+    "TE",
+    "Ankle",
+    "IR"
+   ]
+  ],
+  "CARGADORES": [
+   [
+    "Daiyan Henley",
+    "LB",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Deane Leonard",
+    "CB",
+    "Groin",
+    "Questionable"
+   ],
+   [
+    "Isaiah World",
+    "T",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Rashawn Slater",
+    "T",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Rodney Shelley",
+    "CB",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Tre Harris",
+    "WR",
+    "Back",
+    "Questionable"
+   ],
+   [
+    "Tyler Biadasz",
+    "C",
+    "Knee",
+    "IR"
+   ]
+  ],
+  "CARNEROS": [
+   [
+    "Davante Adams",
+    "WR",
+    "Hamstring",
+    "Out"
+   ],
+   [
+    "Davis Allen",
+    "TE",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Myles Garrett",
+    "LB",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Omar Speights",
+    "LB",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Poona Ford",
+    "DT",
+    "Triceps",
+    "IR"
+   ],
+   [
+    "Puka Nacua",
+    "WR",
+    "Knee - MCL",
+    "IR"
+   ],
+   [
+    "Terrance Ferguson",
+    "TE",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Warren McClendon Jr.",
+    "OL",
+    "Triceps",
+    "IR"
+   ]
+  ],
+  "EMPACADORES": [
+   [
+    "Jayden Reed",
+    "WR",
+    "Neck",
+    "IR"
+   ],
+   [
+    "Tucker Kraft",
+    "TE",
+    "Knee - MCL",
+    "IR"
+   ]
+  ],
+  "GIGANTES": [
+   [
+    "Braxton Berrios",
+    "WR",
+    "Foot",
+    "IR"
+   ],
+   [
+    "Brian Burns",
+    "LB",
+    "Knee (ACL)",
+    "IR"
+   ],
+   [
+    "Bryan Hudson",
+    "OL",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Dawuane Smoot",
+    "DE",
+    "Hip",
+    "Doubtful"
+   ],
+   [
+    "Deonte Banks",
+    "CB",
+    "Concussion",
+    "Questionable"
+   ],
+   [
+    "Elijah Campbell",
+    "S",
+    "Calf",
+    "Doubtful"
+   ],
+   [
+    "Francis Mauigoa",
+    "T",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Greg Newsome II",
+    "CB",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "J.J. McCarthy",
+    "QB",
+    "Thumb",
+    "Out"
+   ],
+   [
+    "Jaxson Dart",
+    "QB",
+    "Knee",
+    "IR"
+   ],
+   [
+    "Korie Black",
+    "CB",
+    "Calf",
+    "Out"
+   ],
+   [
+    "Tremaine Edmunds",
+    "LB",
+    "Chest",
+    "IR"
+   ]
+  ],
+  "HALC. MAR.": [
+   [
+    "Anthony Bradford",
+    "OL",
+    "Knee",
+    "IR"
+   ],
+   [
+    "DeMarcus Lawrence",
+    "LB",
+    "Shoulder",
+    "Out"
+   ],
+   [
+    "Drew Lock",
+    "QB",
+    "Elbow",
+    "IR"
+   ],
+   [
+    "Elijah Arroyo",
+    "TE",
+    "Shoulder",
+    "IR"
+   ],
+   [
+    "George Holani",
+    "RB",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Irvin Charles",
+    "WR",
+    "Ribs",
+    "Questionable"
+   ],
+   [
+    "Jadarian Price",
+    "RB",
+    "Knee - ACL",
+    "IR"
+   ],
+   [
+    "Jalen Milroe",
+    "QB",
+    "Oblique",
+    "Questionable"
+   ],
+   [
+    "Josh Jobe",
+    "CB",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Julian Neal",
+    "CB",
+    "Hamstring",
+    "Out"
+   ]
+  ],
+  "HALCONES": [
+   [
+    "Billy Bowman Jr.",
+    "CB",
+    "Hamstring",
+    "IR"
+   ],
+   [
+    "Corey Levin",
+    "C",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "Da'Shawn Hand",
+    "DT",
+    "Quadriceps",
+    "IR"
+   ],
+   [
+    "Delarrin Turner-Yell",
+    "DB",
+    "Wrist",
+    "IR"
+   ],
+   [
+    "Divine Deablo",
+    "LB",
+    "Hamstring",
+    "IR"
+   ],
+   [
+    "Gervon Dexter Sr.",
+    "DT",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "Michael Penix Jr.",
+    "QB",
+    "Shoulder",
+    "IR"
+   ],
+   [
+    "Zach Harrison",
+    "DE",
+    "Knee",
+    "Out"
+   ]
+  ],
+  "JEFES": [
+   [
+    "Felix Anudike-Uzomah",
+    "DE",
+    "Elbow",
+    "Out"
+   ],
+   [
+    "Jadon Canady",
+    "CB",
+    "Shoulder",
+    "Out"
+   ],
+   [
+    "Jalen Royals",
+    "WR",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Jared Wiley",
+    "TE",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Josh Simmons",
+    "OL",
+    "Back",
+    "IR"
+   ],
+   [
+    "L'Jarius Sneed",
+    "CB",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "Omarr Norman-Lott",
+    "DT",
+    "Knee",
+    "Out"
+   ],
+   [
+    "R Mason Thomas",
+    "DE",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "Tyquan Thornton",
+    "WR",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Xavier Worthy",
+    "WR",
+    "Shoulder",
+    "Out"
+   ]
+  ],
+  "JETS": [
+   [
+    "Arian Smith",
+    "WR",
+    "Knee",
+    "IR"
+   ],
+   [
+    "Blake Freeland",
+    "T",
+    "Back",
+    "IR"
+   ],
+   [
+    "Dylan Parham",
+    "G",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "Geno Smith",
+    "QB",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "Tyler Baron",
+    "DE",
+    "Knee",
+    "Questionable"
+   ]
+  ],
+  "LEONES": [
+   [
+    "Aidan Hutchinson",
+    "DL",
+    "Knee - ACL",
+    "IR"
+   ],
+   [
+    "Brian Branch",
+    "S",
+    "Concussion",
+    "Out"
+   ],
+   [
+    "Cade Mays",
+    "OL",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Chris Hubbard",
+    "T",
+    "Knee",
+    "Out"
+   ],
+   [
+    "DJ Wonnum",
+    "DE",
+    "Back",
+    "Questionable"
+   ],
+   [
+    "Giovanni Manu",
+    "T",
+    "Achilles",
+    "Out"
+   ],
+   [
+    "Jack Campbell",
+    "LB",
+    "Neck",
+    "IR"
+   ],
+   [
+    "Jahmyr Gibbs",
+    "RB",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "Kelvin Beachum",
+    "T",
+    "Triceps",
+    "Out"
+   ],
+   [
+    "Larry Borom",
+    "T",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "Malcolm Rodriguez",
+    "LB",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "Penei Sewell",
+    "T",
+    "Knee - MCL",
+    "IR"
+   ],
+   [
+    "Sione Vaki",
+    "RB",
+    "Ribs",
+    "Questionable"
+   ],
+   [
+    "Thomas Harper",
+    "S",
+    "Ankle",
+    "Out"
+   ]
+  ],
+  "OSOS": [
+   [
+    "Braxton Jones",
+    "OL",
+    "Knee",
+    "IR"
+   ],
+   [
+    "Buddy Johnson",
+    "LB",
+    "Hamstring",
+    "Out"
+   ],
+   [
+    "Coby Bryant",
+    "S",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "Cole Kmet",
+    "TE",
+    "Knee",
+    "IR"
+   ],
+   [
+    "Darnell Wright",
+    "T",
+    "Back",
+    "Questionable"
+   ],
+   [
+    "Dayo Odeyingbo",
+    "DE",
+    "Quadriceps",
+    "IR"
+   ],
+   [
+    "Devin Bush",
+    "LB",
+    "Knee - ACL",
+    "IR"
+   ],
+   [
+    "Kyle Monangai",
+    "RB",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Kyler Gordon",
+    "CB",
+    "Hamstring",
+    "Out"
+   ],
+   [
+    "Ozzy Trapilo",
+    "T",
+    "Foot",
+    "IR"
+   ],
+   [
+    "Sam Roush",
+    "TE",
+    "kidney",
+    "Out"
+   ],
+   [
+    "Stephen Carlson",
+    "TE",
+    "Knee - ACL",
+    "IR"
+   ],
+   [
+    "Zavier Scott",
+    "RB",
+    "Thumb",
+    "Questionable"
+   ]
+  ],
+  "PANTERAS": [
+   [
+    "Brady Christensen",
+    "G",
+    "Hamstring",
+    "IR"
+   ],
+   [
+    "Damien Lewis",
+    "G",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Darren Waller",
+    "TE",
+    "Knee",
+    "Out"
+   ],
+   [
+    "Feleipe Franks",
+    "TE",
+    "Wrist",
+    "IR"
+   ],
+   [
+    "Jaycee Horn",
+    "CB",
+    "Quadricep",
+    "Questionable"
+   ],
+   [
+    "Taylor Moton",
+    "OT",
+    "Fibula",
+    "IR"
+   ],
+   [
+    "Torricelli Simpkins III",
+    "G",
+    "Ankle",
+    "Out"
+   ],
+   [
+    "Xavier Legette",
+    "WR",
+    "Knee",
+    "IR"
+   ]
+  ],
+  "PATRIOTAS": [
+   [
+    "A.J. Brown",
+    "WR",
+    "Hamstring",
+    "IR"
+   ],
+   [
+    "Caleb Lomu",
+    "T",
+    "Knee",
+    "IR"
+   ],
+   [
+    "Charles Woods",
+    "CB",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "Christian Elliss",
+    "LB",
+    "Concussion",
+    "Questionable"
+   ],
+   [
+    "Cory Durden",
+    "DT",
+    "Illness",
+    "Questionable"
+   ],
+   [
+    "Darius Muasau",
+    "LB",
+    "Shoulder",
+    "Out"
+   ],
+   [
+    "Drake Maye",
+    "QB",
+    "Fibula",
+    "Out"
+   ],
+   [
+    "Eric Gregory",
+    "DT",
+    "Ankle",
+    "Out"
+   ],
+   [
+    "Erick Hunter",
+    "LB",
+    "Shoulder",
+    "Questionable"
+   ],
+   [
+    "Mike Onwenu",
+    "OL",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Namdi Obiazor",
+    "LB",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "Reggie Gilliam",
+    "RB",
+    "Wrist",
+    "IR"
+   ],
+   [
+    "Rhamondre Stevenson",
+    "RB",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "Tommy DeVito",
+    "QB",
+    "Chest",
+    "Questionable"
+   ],
+   [
+    "TreVeyon Henderson",
+    "RB",
+    "Illness",
+    "Out"
+   ]
+  ],
+  "POTROS": [
+   [
+    "Alec Pierce",
+    "WR",
+    "Heel",
+    "IR"
+   ],
+   [
+    "Mo Alie-Cox",
+    "TE",
+    "Groin",
+    "IR"
+   ],
+   [
+    "Sauce Gardner",
+    "DB",
+    "Neck",
+    "IR"
+   ],
+   [
+    "Will Mallory",
+    "TE",
+    "Hamstring",
+    "IR"
+   ]
+  ],
+  "RAIDERS": [
+   [
+    "Adam Butler",
+    "DT",
+    "Back",
+    "Questionable"
+   ],
+   [
+    "Dont'e Thornton Jr.",
+    "WR",
+    "Concussion",
+    "Out"
+   ],
+   [
+    "Ian Thomas",
+    "TE",
+    "Concussion",
+    "Out"
+   ],
+   [
+    "Jackson Powers-Johnson",
+    "OL",
+    "Achilles",
+    "IR"
+   ],
+   [
+    "Jeremy Chinn",
+    "S",
+    "Back",
+    "Questionable"
+   ],
+   [
+    "Maxx Crosby",
+    "DE",
+    "Shoulder",
+    "Questionable"
+   ],
+   [
+    "Michael Mayer",
+    "TE",
+    "Knee",
+    "IR"
+   ],
+   [
+    "Mike Washington Jr.",
+    "RB",
+    "Concussion",
+    "Out"
+   ],
+   [
+    "Taron Johnson",
+    "CB",
+    "Concussion",
+    "Out"
+   ],
+   [
+    "Tim Keenan III",
+    "DT",
+    "Knee",
+    "Questionable"
+   ]
+  ],
+  "SANTOS": [
+   [
+    "Audric Estime",
+    "RB",
+    "Illness",
+    "Questionable"
+   ],
+   [
+    "CJ Donaldson",
+    "RB",
+    "Knee",
+    "IR"
+   ],
+   [
+    "Martin Emerson Jr.",
+    "DB",
+    "Shin",
+    "IR"
+   ],
+   [
+    "Tyler Shough",
+    "QB",
+    "Shoulder - AC Joint",
+    "IR"
+   ]
+  ],
+  "TEXANOS": [
+   [
+    "Azeez Al-Shaair",
+    "LB",
+    "Groin",
+    "IR"
+   ],
+   [
+    "Blake Fisher",
+    "OL",
+    "Hamstring",
+    "IR"
+   ],
+   [
+    "David Montgomery",
+    "RB",
+    "Foot",
+    "IR"
+   ],
+   [
+    "Jaylin Noel",
+    "WR",
+    "Toe",
+    "IR"
+   ],
+   [
+    "Mario Edwards Jr.",
+    "DE",
+    "Knee - ACL",
+    "IR"
+   ]
+  ],
+  "TITANES": [
+   [
+    "Carnell Tate",
+    "WR",
+    "Ankle",
+    "Out"
+   ],
+   [
+    "Chimere Dike",
+    "WR",
+    "Shoulder",
+    "IR"
+   ],
+   [
+    "Cordale Flott",
+    "CB",
+    "Concussion",
+    "Out"
+   ],
+   [
+    "James Williams",
+    "LB",
+    "Groin",
+    "Questionable"
+   ],
+   [
+    "Kevin Winston Jr.",
+    "S",
+    "Hamstring",
+    "Questionable"
+   ],
+   [
+    "Solomon Thomas",
+    "DT",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "Tommy Townsend",
+    "P",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "Truman Jones",
+    "DE",
+    "Hamstring",
+    "Questionable"
+   ],
+   [
+    "Tyjae Spears",
+    "RB",
+    "Knee",
+    "IR"
+   ],
+   [
+    "Wan'Dale Robinson",
+    "WR",
+    "Ankle",
+    "IR"
+   ]
+  ],
+  "VAQUEROS": [
+   [
+    "Ameer Speed",
+    "CB",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "Camden Brown",
+    "WR",
+    "Collarbone",
+    "IR"
+   ],
+   [
+    "CeeDee Lamb",
+    "WR",
+    "Concussion",
+    "Doubtful"
+   ],
+   [
+    "DaRon Bland",
+    "DB",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "Jake Ferguson",
+    "TE",
+    "Knee - MCL",
+    "IR"
+   ],
+   [
+    "Otito Ogbonnia",
+    "DE",
+    "Ankle",
+    "Out"
+   ],
+   [
+    "Shavon Revel Jr.",
+    "DB",
+    "Ankle",
+    "IR"
+   ],
+   [
+    "T.J. Bass",
+    "OL",
+    "Knee",
+    "IR"
+   ],
+   [
+    "Tyler Guyton",
+    "T",
+    "Shoulder",
+    "Questionable"
+   ]
+  ],
+  "VIKINGOS": [
+   [
+    "Andrew Van Ginkel",
+    "LB",
+    "Shoulder",
+    "IR"
+   ],
+   [
+    "Bo Richter",
+    "LB",
+    "Foot",
+    "Questionable"
+   ],
+   [
+    "Christian Darrisaw",
+    "T",
+    "Ankle",
+    "Questionable"
+   ],
+   [
+    "Donovan Jackson",
+    "OL",
+    "Knee - Meniscus",
+    "IR"
+   ],
+   [
+    "Gavin Bartholomew",
+    "TE",
+    "Knee - MCL",
+    "IR"
+   ],
+   [
+    "Joe Huber",
+    "G",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "Josh Oliver",
+    "TE",
+    "Biceps",
+    "Questionable"
+   ],
+   [
+    "Kyle Van Noy",
+    "LB",
+    "Hamstring",
+    "Out"
+   ],
+   [
+    "Ryan Van Demark",
+    "T",
+    "Knee",
+    "Questionable"
+   ],
+   [
+    "Zemaiah Vaughn",
+    "CB",
+    "Ankle",
+    "Questionable"
+   ]
+  ]
+ },
  "clima": {
   "1": {
    "d": "Techo fijo (laterales abiertos)",
-   "t": null,
-   "l": null
+   "t": 63,
+   "l": 0
   },
   "2": {
    "d": "Techo retráctil",
-   "t": null,
-   "l": null
+   "t": 52,
+   "l": 0
   },
   "3": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 50,
+   "l": 10
   },
   "4": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 41,
+   "l": 10
   },
   "5": {
    "d": "Techo retráctil",
-   "t": null,
-   "l": null
+   "t": 70,
+   "l": 90
   },
   "6": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 41,
+   "l": 0
   },
   "7": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 59,
+   "l": 10
   },
   "8": {
    "d": "Techo retráctil",
-   "t": null,
-   "l": null
+   "t": 61,
+   "l": 10
   },
   "9": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 43,
+   "l": 10
   },
   "10": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 59,
+   "l": 100
   },
   "11": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 23,
+   "l": 0
   },
   "12": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 73,
+   "l": 0
   },
   "13": {
    "d": "No (abierto)",
-   "t": null,
-   "l": null
+   "t": 37,
+   "l": 20
   }
  },
  "estadios": {
